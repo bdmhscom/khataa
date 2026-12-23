@@ -1,0 +1,6 @@
+{
+  "name": "Khata",
+  "description": "Offline personal finance and remittance ledger pre-loaded with your Khata backup for BDT and SAR wallets, bank accounts, DPS savings, receipts, and contacts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
